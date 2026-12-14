@@ -91,7 +91,7 @@ window.SECTIONS = {
   lettre: {
     id: "lettre",
     name: "Lettres et Langues",
-    providedBy: "inaam weili / nour faidi / esra benjeddou / souaad sillini",
+    providedBy: "inaam weili / nour faidi / souaad sillini / esra benjeddou ",
     color: "var(--color-lettre)",
     colorDark: "var(--color-lettre-dark)",
     bgColor: "var(--bg-lettre)",
